@@ -22,7 +22,7 @@ class Strings {
   static const profileImage = '/images/about.png';
 
   // Header & Footer
-  static const tabWork = 'Work';
+  static const tabWork = 'Home';
   static const tabAbout = 'About';
   static const tabContact = 'Contact';
   static const copyright = '© Copyright - Fagan Aliyev';
@@ -44,9 +44,6 @@ class Strings {
   static const aboutDesc =
       'I am a Flutter developer who builds clean, fast and user-friendly mobile apps for iOS and Android. I enjoy turning ideas into simple, reliable products that people like to use.';
   static const resume = 'CV | Resume';
-
-  // Jobs
-  static const workExperience = 'Work Experience';
 
   // Contact
   static const letsTalk = 'Let’s\ntalk';
