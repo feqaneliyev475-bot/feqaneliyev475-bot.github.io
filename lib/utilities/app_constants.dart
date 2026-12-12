@@ -1,5 +1,5 @@
 // Urls
-const String siteUrl = '';
+const String siteUrl = 'https://feqaneliyev475-bot.github.io/';
 const String githubUrl = 'https://github.com/feqaneliyev475-bot';
 const String linkedinUrl = 'https://www.linkedin.com/in/fagan-aliyev-4b5243405';
 const String instagramUrl = 'https://www.instagram.com/faliyev01';
