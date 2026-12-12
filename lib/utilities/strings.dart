@@ -16,10 +16,10 @@ class Strings {
 
   // Assets
   static const mainIconLight = '/images/icons/main-icon-light.png';
-  static const mgIcon = '/images/icons/mg-icon.png';
-  static const mgIconWhite = '/images/icons/mg-icon-white.png';
+  static const faIcon = '/images/icons/fa-icon.png';
+  static const faIconWhite = '/images/icons/fa-icon-white.png';
   static const mainIconDark = '/images/icons/main-icon-dark.png';
-  static const profileImage = '/images/about.webp';
+  static const profileImage = '/images/about.png';
 
   // Header & Footer
   static const tabWork = 'Work';
@@ -56,7 +56,7 @@ class Strings {
   static const yourNameLabel = 'Full Name';
   static const fullNameHintText = 'e.g. John Doe';
   static const yourEmailLabel = 'Email';
-  static const emailHintText = 'e.g. bigdjohn@gmail.com';
+  static const emailHintText = 'e.g. name@example.com';
   static const yourMessageLabel = 'Message';
   static const messageHintText = 'Type something ...';
   static const required = 'This field is required';

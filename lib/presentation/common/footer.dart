@@ -24,7 +24,6 @@ class Footer extends StatelessComponent {
           const SocialIcon(icon: 'github', url: githubUrl, label: 'GitHub'),
           const SocialIcon(icon: 'linkedin', url: linkedinUrl, label: 'LinkedIn'),
           const SocialIcon(icon: 'instagram', url: instagramUrl, label: 'Instagram'),
-          const SocialIcon(icon: 'facebook', url: facebookUrl, label: 'Facebook'),
           const SocialIcon(icon: 'envelope', url: 'mailto:$emailAddress?subject=Portfolio', label: 'Email'),
         ]),
         p([.text(Strings.copyright)]),

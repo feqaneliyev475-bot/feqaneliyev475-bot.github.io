@@ -1,11 +1,11 @@
 {
-    "name": "Maharram Guliyev | Flutter Developer",
-    "short_name": "Maharram",
+    "name": "Fagan Aliyev | Flutter Developer",
+    "short_name": "Fagan",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#010623",
     "theme_color": "#010623",
-    "description": "Portfolio of Maharram Guliyev, Flutter developer.",
+    "description": "Portfolio of Fagan Aliyev, Flutter developer.",
     "prefer_related_applications": false,
     "icons": [
         {
